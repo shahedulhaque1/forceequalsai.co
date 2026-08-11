@@ -1,0 +1,5 @@
+# Dependencies / Build outputs
+.vercel
+.DS_Store
+Thumbs.db
+*.log
